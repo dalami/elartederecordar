@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Arte de Recordar lo que Eres - Diego Alami</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0d1b2a;
+            /* Azul noche profundo */
+            --accent-color: #e0a352;
+            /* Dorado suave */
+            --text-light: #ffffff;
+            --text-dark: #333333;
+            --bg-light: #fafafa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Cinzel', serif;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(13, 27, 42, 0.8), rgba(13, 27, 42, 0.9)),
+                url('https://images.unsplash.com/photo-1506318137071-a8e063b4bc13?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .cta-button {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            transition: transform 0.3s ease, background 0.3s ease;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            background-color: #c98e3d;
+        }
+
+        /* Sección Libro */
+        .section-book {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .book-img {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .book-img img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .book-info {
+            flex: 1.5;
+            min-width: 300px;
+        }
+
+        .book-info h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .book-info p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        /* Audiencia */
+        .target-audience {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .target-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .target-item {
+            padding: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            transition: background 0.3s;
+        }
+
+        .target-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 20px;
+            text-align: center;
+            background: #f1f1f1;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+
+            .section-book {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>El arte de recordar lo que eres</h1>
+            <p>¿Y si no viniste a buscarte… sino a recordarte?</p>
+            <a href="#comprar" class="cta-button">Empezar el viaje</a>
+        </div>
+    </header>
+
+    <section class="section-book">
+        <div class="book-img">
+            <img src="img/arte.jpg" alt="Portada El arte de recordar lo que eres">
+        </div>
+        <div class="book-info">
+            <h2>Mucho más que una novela</h2>
+            <p>A través de <strong>Leo</strong>, un hombre atrapado en su rutina, conocerás lo que sucede cuando la vida
+                colapsa... y eso, lejos de ser el final, se convierte en el principio de algo mucho más grande.</p>
+            <p>Guiado por encuentros, espejos humanos y silencios reveladores, esta historia es un puente entre el
+                olvido y la verdad. Un camino de reconexión profunda que te llevará a cuestionarte quién eres realmente.
+            </p>
+            <p><strong>Temas clave:</strong> Manifestación, sanación de heridas, intuición y propósito de vida.</p>
+        </div>
+    </section>
+
+    <section class="target-audience">
+        <h2>¿Es este libro para ti?</h2>
+        <div class="target-grid">
+            <div class="target-item">
+                <h3>Despertar</h3>
+                <p>Para quienes están iniciando su camino espiritual y buscan respuestas profundas.</p>
+            </div>
+            <div class="target-item">
+                <h3>Buscadores</h3>
+                <p>Para lectores de la Ley de Atracción que desean ir más allá de la superficie.</p>
+            </div>
+            <div class="target-item">
+                <h3>Transformación</h3>
+                <p>Para quienes transitan un proceso de reconexión interna y cambio de vida.</p>
+            </div>
+            <div class="target-item">
+                <h3>Almas Sensibles</h3>
+                <p>Para quienes sienten que "hay algo más" y buscan ponerle palabras a ese sentir.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 80px 20px; text-align: center;" id="comprar">
+        <h2>No es casualidad que estés aquí</h2>
+        <p style="margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">Si estás en tu propio
+            proceso de transformación, este libro te ha encontrado.</p>
+        <a href="https://pay.hotmart.com/G101121881I" target="_blank" class="cta-button">Obtener mi copia ahora</a>
+        <p style="margin-top: 20px; font-size: 0.9rem; color: #666;">Incluye guiños al <em>Diario de Manifestación</em>
+            y <em>Tu Poder Invisible</em>.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Diego Alami - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
